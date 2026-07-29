@@ -1,0 +1,9 @@
+{
+  "name": "Atelier Nira",
+  "short_name": "Nira",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#11100e",
+  "theme_color": "#b88a58",
+  "description": "Interior design and architecture portfolio concept."
+}

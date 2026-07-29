@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Atelier Nira | Interior Design & Architecture</title>
+  <meta name="description" content="A premium photo-first interior design and architecture portfolio with projects, before-and-after, process and WhatsApp consultation.">
+  <meta name="keywords" content="interior designer website, architect portfolio, luxury interior website, architecture studio website, AJAYNXT">
+  <meta name="author" content="AJAYNXT">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#11100e">
+  <link rel="canonical" href="https://interior.ajaynxt.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Atelier Nira | Interior Design & Architecture">
+  <meta property="og:description" content="Homes and spaces shaped around how people live.">
+  <meta property="og:url" content="https://interior.ajaynxt.com/">
+  <meta property="og:image" content="https://images.pexels.com/photos/6316055/pexels-photo-6316055.jpeg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@graph":[
+      {
+        "@type":"WebSite",
+        "@id":"https://interior.ajaynxt.com/#website",
+        "url":"https://interior.ajaynxt.com/",
+        "name":"Atelier Nira",
+        "publisher":{"@id":"https://interior.ajaynxt.com/#studio"}
+      },
+      {
+        "@type":"ProfessionalService",
+        "@id":"https://interior.ajaynxt.com/#studio",
+        "name":"Atelier Nira",
+        "url":"https://interior.ajaynxt.com/",
+        "telephone":"+91-99295-62585",
+        "priceRange":"₹₹₹",
+        "areaServed":"India",
+        "knowsAbout":["Interior design","Architecture","Space planning","Residential interiors","Hospitality interiors","Commercial interiors"]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="shell nav">
+    <a class="brand" href="#home" aria-label="Atelier Nira home">
+      <span class="brand-mark">N</span>
+      <span><strong>ATELIER NIRA</strong><small>INTERIORS · ARCHITECTURE</small></span>
+    </a>
+    <button class="menu-button" id="menuButton" aria-expanded="false">Menu</button>
+    <nav id="navLinks">
+      <a href="#projects">Projects</a>
+      <a href="#transformation">Before / After</a>
+      <a href="#services">Services</a>
+      <a href="#process">Process</a>
+      <a href="#consultation">Consultation</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="nav-cta" href="#consultation">Start a Project</a>
+  </div>
+</header>
+
+<aside class="customizer">
+  <button class="customizer-toggle" id="customizerToggle">Customize</button>
+  <div class="customizer-panel" id="customizerPanel">
+    <section><h3>Hero Styles</h3><div class="style-list" id="styleList"></div></section>
+    <section>
+      <h3>Color Library</h3>
+      <input id="colorSearch" type="search" placeholder="Search color or enter #HEX">
+      <div class="color-list" id="colorList"></div>
+      <div class="control-grid"><input id="colorPicker" type="color" value="#b88a58"><button id="lockColor">Lock Color</button></div>
+    </section>
+    <section><h3>Text Library</h3><div class="text-list" id="textList"></div><button class="wide-control" id="lockText">Lock Text</button></section>
+    <section>
+      <h3>Font Library</h3>
+      <input id="fontSearch" type="search" placeholder="Search font">
+      <select id="fontSelect">
+        <option value="Inter, Arial, sans-serif">Inter</option>
+        <option value="Manrope, Arial, sans-serif">Manrope</option>
+        <option value="Georgia, serif">Georgia</option>
+        <option value="'Times New Roman', serif">Times New Roman</option>
+        <option value="'Trebuchet MS', Arial, sans-serif">Trebuchet</option>
+        <option value="Arial, sans-serif">Arial</option>
+      </select>
+      <button class="wide-control" id="lockFont">Lock Font</button>
+    </section>
+    <section class="control-grid"><button id="themeToggle">Light Mode</button><button id="autoToggle">Pause Auto</button></section>
+  </div>
+</aside>
+
+<main id="main">
+  <section class="hero hero-01" id="home">
+    <div class="hero-image" id="heroImage"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content shell">
+      <div class="hero-copy">
+        <span class="eyebrow" id="heroKicker">Interior Design · Architecture · Styling</span>
+        <h1 id="heroTitle">Spaces That Feel Considered.</h1>
+        <p id="heroText">Thoughtful interiors shaped around real life.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">View Projects</a>
+          <a class="button outline" href="#consultation">Start a Project</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-style-bar">
+      <button id="previousStyle" aria-label="Previous hero">‹</button>
+      <div id="styleDots"></div>
+      <button id="nextStyle" aria-label="Next hero">›</button>
+      <span id="styleName">01 · Warm Minimalism</span>
+    </div>
+  </section>
+
+  <section class="intro-strip">
+    <div class="shell">
+      <div><small>Residential · Hospitality · Commercial</small><strong>From first brief to final styling.</strong></div>
+      <a href="#projects">Browse the portfolio</a>
+      <a href="#consultation">Book a consultation</a>
+    </div>
+  </section>
+
+  <section class="section shell" id="projects">
+    <div class="section-heading reveal">
+      <div><span class="eyebrow">Selected Projects</span><h2>Browse by space, not by decoration style</h2></div>
+      <p>Each project includes context, scope, room type and design direction before the enquiry.</p>
+    </div>
+    <div class="project-filter reveal" id="projectFilter"></div>
+    <div class="project-grid" id="projectGrid"></div>
+  </section>
+
+  <section class="section transformation-section" id="transformation">
+    <div class="shell">
+      <div class="section-heading reveal">
+        <div><span class="eyebrow">Before & After</span><h2>Design decisions become visible in comparison</h2></div>
+        <p>Use real project photography from the same angle with clear notes about planning, materials and lighting.</p>
+      </div>
+      <div class="comparison-layout">
+        <div class="comparison reveal">
+          <img class="before" src="https://images.pexels.com/photos/1090638/pexels-photo-1090638.jpeg?auto=compress&cs=tinysrgb&w=1800" alt="Interior before concept">
+          <div class="after-wrap" id="afterWrap"><img src="https://images.pexels.com/photos/6588599/pexels-photo-6588599.jpeg?auto=compress&cs=tinysrgb&w=1800" alt="Interior after concept"></div>
+          <span class="before-label">Before</span><span class="after-label">After</span>
+          <input id="comparisonRange" type="range" min="0" max="100" value="54" aria-label="Compare before and after">
+        </div>
+        <article class="comparison-copy reveal">
+          <span class="eyebrow">Living Room Rework</span>
+          <h3>Better movement, warmer light, calmer storage.</h3>
+          <p>The project story explains the problem, planning response, materials and practical outcome without inventing dramatic claims.</p>
+          <div class="fact-grid"><span>Furniture planning</span><span>Lighting layers</span><span>Storage integration</span><span>Material palette</span></div>
+          <a class="button primary" href="#consultation">Discuss Your Space</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section services-section" id="services">
+    <div class="shell">
+      <div class="section-heading reveal">
+        <div><span class="eyebrow">Studio Services</span><h2>Choose the scope that matches the project</h2></div>
+        <p>Service boundaries, deliverables and site responsibilities should be written clearly.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card reveal"><b>01</b><h3>Interior Design</h3><p>Concept, space planning, material direction, drawings and site coordination.</p><button data-service="Interior Design">Discuss scope</button></article>
+        <article class="service-card reveal"><b>02</b><h3>Architecture</h3><p>Planning, massing, façade direction and consultant coordination.</p><button data-service="Architecture">Discuss scope</button></article>
+        <article class="service-card reveal"><b>03</b><h3>Renovation</h3><p>Existing-space assessment, phased design and execution planning.</p><button data-service="Renovation">Discuss scope</button></article>
+        <article class="service-card reveal"><b>04</b><h3>Styling & Furniture</h3><p>Furniture selection, art, soft furnishings and final visual composition.</p><button data-service="Styling and Furniture">Discuss scope</button></article>
+        <article class="service-card reveal"><b>05</b><h3>Hospitality Design</h3><p>Guest rooms, cafés, boutique stays and experience-led spaces.</p><button data-service="Hospitality Design">Discuss scope</button></article>
+        <article class="service-card reveal"><b>06</b><h3>Commercial Spaces</h3><p>Workplaces, retail and client-facing business environments.</p><button data-service="Commercial Interiors">Discuss scope</button></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section room-section">
+    <div class="shell room-layout">
+      <div class="room-copy reveal">
+        <span class="eyebrow">Room by Room</span>
+        <h2 id="roomTitle">Living Spaces</h2>
+        <p id="roomText">Furniture placement, circulation, lighting and storage designed as one system.</p>
+        <div class="room-tabs" id="roomTabs"></div>
+        <button class="button primary" id="roomEnquiry">Ask About This Space</button>
+      </div>
+      <div class="room-image reveal" id="roomImage"></div>
+    </div>
+  </section>
+
+  <section class="section process-section" id="process">
+    <div class="shell">
+      <div class="section-heading reveal">
+        <div><span class="eyebrow">Design Process</span><h2>A clear sequence keeps the project moving</h2></div>
+      </div>
+      <div class="process-grid">
+        <article class="reveal"><b>01</b><h3>Discovery</h3><p>Site, lifestyle, priorities, budget range and timeline.</p></article>
+        <article class="reveal"><b>02</b><h3>Concept</h3><p>Planning options, mood, materials and design direction.</p></article>
+        <article class="reveal"><b>03</b><h3>Detailing</h3><p>Drawings, specifications, furniture and lighting decisions.</p></article>
+        <article class="reveal"><b>04</b><h3>Execution</h3><p>Site coordination, reviews, changes and documentation.</p></article>
+        <article class="reveal"><b>05</b><h3>Styling</h3><p>Furniture placement, art, textiles and final handover.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section budget-section">
+    <div class="shell budget-grid">
+      <div class="reveal">
+        <span class="eyebrow">Project Budget</span>
+        <h2>Start with a realistic range</h2>
+        <p>This concept estimator helps organise the enquiry. It is not a quotation.</p>
+        <form class="budget-form" id="budgetForm">
+          <label>Project Type<select id="budgetType"><option value="1800">Residential Interior</option><option value="2200">Luxury Residential</option><option value="1600">Commercial Interior</option><option value="2500">Hospitality Interior</option></select></label>
+          <label>Approximate Area (sq.ft.)<input id="budgetArea" type="number" min="200" value="1600"></label>
+          <label>Scope<select id="budgetScope"><option value="1">Design Only</option><option value="1.35">Design + Coordination</option><option value="2.1">Turnkey Concept Range</option></select></label>
+        </form>
+      </div>
+      <article class="budget-card reveal">
+        <span>Indicative planning range</span>
+        <strong id="budgetResult">₹28,80,000</strong>
+        <p id="budgetNote">Illustrative only. Final scope depends on site condition, city, materials, furniture, services and execution responsibility.</p>
+        <a class="button primary" href="#consultation">Request a Project Discussion</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="section material-section">
+    <div class="shell material-grid">
+      <div class="material-image reveal"></div>
+      <div class="reveal">
+        <span class="eyebrow">Material Direction</span>
+        <h2>Materials should age well, not only photograph well</h2>
+        <p>Durability, maintenance, touch, light response, sourcing and budget all shape the final palette.</p>
+        <div class="material-list"><span>Natural stone</span><span>Warm timber</span><span>Textured plaster</span><span>Metal accents</span><span>Performance fabrics</span><span>Layered lighting</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section consultation-section" id="consultation">
+    <div class="shell consultation-grid">
+      <div class="reveal">
+        <span class="eyebrow">Project Consultation</span>
+        <h2>Share the space, scope and starting point</h2>
+        <p>The form opens WhatsApp with the project information already organised.</p>
+        <div class="consult-points"><span>Project type</span><span>Location and area</span><span>Budget range</span><span>Timeline</span></div>
+      </div>
+      <form class="consultation-form reveal" id="consultationForm">
+        <label>Full Name<input name="name" required></label>
+        <label>Phone / WhatsApp<input name="phone" inputmode="tel" required></label>
+        <label>Project Type<select name="type"><option>Home Interior</option><option>Villa</option><option>Apartment Renovation</option><option>Office</option><option>Retail</option><option>Hospitality</option></select></label>
+        <label>Location<input name="location" required></label>
+        <label>Approximate Area<input name="area" inputmode="numeric" placeholder="e.g. 1800 sq.ft."></label>
+        <label>Budget Range<select name="budget"><option>Under ₹15 Lakh</option><option>₹15–30 Lakh</option><option>₹30–60 Lakh</option><option>₹60 Lakh–₹1.2 Cr</option><option>₹1.2 Cr+</option></select></label>
+        <label>Timeline<select name="timeline"><option>Within 3 Months</option><option>3–6 Months</option><option>6–12 Months</option><option>Planning Stage</option></select></label>
+        <label>Service<select name="service"><option>Interior Design</option><option>Architecture</option><option>Renovation</option><option>Styling & Furniture</option><option>Turnkey Discussion</option></select></label>
+        <label class="full">Project Notes<textarea name="notes" rows="5" placeholder="Current condition, rooms, priorities or reference style"></textarea></label>
+        <button class="button primary full" type="submit">Start on WhatsApp</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="section faq-section">
+    <div class="shell faq-grid">
+      <div class="reveal"><span class="eyebrow">Frequently Asked</span><h2>Questions before the first meeting</h2></div>
+      <div class="faq-list reveal">
+        <details><summary>What should we bring to the first consultation?</summary><p>Site location, approximate area, floor plan if available, priorities, timeline and a realistic budget range.</p></details>
+        <details><summary>Does design include execution?</summary><p>Only when the written proposal says so. Design, procurement, coordination and turnkey execution should be separated clearly.</p></details>
+        <details><summary>How are fees calculated?</summary><p>Studios may use a fixed fee, area-based fee, percentage, milestone structure or a combination depending on scope.</p></details>
+        <details><summary>Are these projects and budgets real?</summary><p>No. This is a portfolio concept. Replace all projects, images, budgets and claims with verified client information.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section contact-section" id="contact">
+    <div class="shell contact-grid">
+      <div class="reveal">
+        <span class="eyebrow">Built by AJAYNXT</span>
+        <h2>Turn design attention into qualified project enquiries</h2>
+        <p>This showcase combines photo-first presentation with practical scope, budget and consultation flows.</p>
+        <div class="contact-points"><span>Interior designer portfolios</span><span>Architecture studio websites</span><span>Project landing pages</span></div>
+      </div>
+      <form class="contact-form reveal" id="contactForm">
+        <label>Name<input name="name" required></label>
+        <label>Studio / Company<input name="studio"></label>
+        <label>Phone / WhatsApp<input name="phone" inputmode="tel" required></label>
+        <label>Website Type<select name="type"><option>Interior Designer</option><option>Architect</option><option>Turnkey Studio</option><option>Furniture Studio</option></select></label>
+        <label class="full">Requirement<textarea name="message" rows="5"></textarea></label>
+        <button class="button primary full" type="submit">Send Website Enquiry</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="shell footer-grid">
+    <div><a class="brand" href="#home"><span class="brand-mark">N</span><span><strong>ATELIER NIRA</strong><small>INTERIORS · ARCHITECTURE</small></span></a><p>Photo-first interior website concept by AJAYNXT.</p></div>
+    <div><strong>Explore</strong><a href="#projects">Projects</a><a href="#process">Process</a><a href="#consultation">Start a Project</a></div>
+    <div><strong>AJAYNXT</strong><a href="https://ajaynxt.com">ajaynxt.com</a><a href="tel:+919929562585">+91 99295 62585</a></div>
+  </div>
+  <div class="shell footer-bottom">Concept content only. Replace projects, budgets, images, scope and credentials with verified client information.</div>
+</footer>
+
+<div class="mobile-actions"><a href="tel:+919929562585">Call</a><a href="https://wa.me/919929562585">WhatsApp</a><a href="#projects">Projects</a><a href="#consultation">Start</a></div>
+
+<script src="script.js"></script>
+</body>
+</html>
