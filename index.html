@@ -3,47 +3,196 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Atelier Nira | Interior Design & Architecture</title>
-  <meta name="description" content="A premium photo-first interior design and architecture portfolio with projects, before-and-after, process and WhatsApp consultation.">
+  <title>Atelier Nira | Fictional Interior Design Website Concept by AJAYNXT</title>
+  <meta name="description" content="Atelier Nira is a fictional interior design and architecture website concept designed and developed by AJAYNXT. Not a real interior design studio, architect, turnkey contractor or consultation service. Official AJAYNXT contact: +91 99295 62585, Instagram @ajay_nxt_.">
   <meta name="keywords" content="interior designer website, architect portfolio, luxury interior website, architecture studio website, AJAYNXT">
-  <meta name="author" content="AJAYNXT">
-  <meta name="robots" content="index, follow">
+  <meta name="author" content="Ajay Saini">
+  <meta name="creator" content="AJAYNXT">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#11100e">
   <link rel="canonical" href="https://interior.ajaynxt.com/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Atelier Nira | Interior Design & Architecture">
-  <meta property="og:description" content="Homes and spaces shaped around how people live.">
+  <meta property="og:title" content="Atelier Nira | Fictional Interior Design Website Concept by AJAYNXT">
+  <meta property="og:description" content="A fictional interior design, architecture, budget-estimator and consultation website concept created by AJAYNXT.">
   <meta property="og:url" content="https://interior.ajaynxt.com/">
+  <meta property="og:site_name" content="AJAYNXT · Atelier Nira Demo">
   <meta property="og:image" content="https://images.pexels.com/photos/6316055/pexels-photo-6316055.jpeg">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Atelier Nira | AJAYNXT Interior Demo">
+  <meta name="twitter:description" content="A fictional interior design and architecture website concept designed by AJAYNXT.">
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
-  {
-    "@context":"https://schema.org",
-    "@graph":[
-      {
-        "@type":"WebSite",
-        "@id":"https://interior.ajaynxt.com/#website",
-        "url":"https://interior.ajaynxt.com/",
-        "name":"Atelier Nira",
-        "publisher":{"@id":"https://interior.ajaynxt.com/#studio"}
-      },
-      {
-        "@type":"ProfessionalService",
-        "@id":"https://interior.ajaynxt.com/#studio",
-        "name":"Atelier Nira",
-        "url":"https://interior.ajaynxt.com/",
-        "telephone":"+91-99295-62585",
-        "priceRange":"₹₹₹",
-        "areaServed":"India",
-        "knowsAbout":["Interior design","Architecture","Space planning","Residential interiors","Hospitality interiors","Commercial interiors"]
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://ajaynxt.com/#organization",
+      "name": "AJAYNXT",
+      "alternateName": "AJAY NXT",
+      "url": "https://ajaynxt.com/",
+      "telephone": "+91-99295-62585",
+      "email": "ajayx3neha@gmail.com",
+      "sameAs": [
+        "https://www.instagram.com/ajay_nxt_/"
+      ],
+      "founder": {
+        "@id": "https://ajaynxt.com/#ajay-saini"
       }
-    ]
-  }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://ajaynxt.com/#ajay-saini",
+      "name": "Ajay Saini",
+      "url": "https://ajaynxt.com/",
+      "jobTitle": "Website Designer and Developer",
+      "telephone": "+91-99295-62585",
+      "email": "ajayx3neha@gmail.com",
+      "sameAs": [
+        "https://www.instagram.com/ajay_nxt_/"
+      ],
+      "worksFor": {
+        "@id": "https://ajaynxt.com/#organization"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://interior.ajaynxt.com/#website",
+      "url": "https://interior.ajaynxt.com/",
+      "name": "Atelier Nira",
+      "description": "A fictional interior design website portfolio concept created by AJAYNXT.",
+      "creator": {
+        "@id": "https://ajaynxt.com/#ajay-saini"
+      },
+      "publisher": {
+        "@id": "https://ajaynxt.com/#organization"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://interior.ajaynxt.com/#creativework",
+      "name": "Atelier Nira Interior Design Website Concept",
+      "url": "https://interior.ajaynxt.com/",
+      "description": "A fictional interior design, architecture, project portfolio, budget estimator and consultation website concept designed and developed by AJAYNXT for portfolio demonstration.",
+      "genre": "Interior design and architecture web design",
+      "creator": {
+        "@id": "https://ajaynxt.com/#ajay-saini"
+      },
+      "publisher": {
+        "@id": "https://ajaynxt.com/#organization"
+      }
+    }
+  ]
+}
   </script>
+
+  <style id="ajaynxt-interior-demo-styles">
+    .ajaynxt-demo-notice{
+      position:fixed;
+      inset:0 0 auto 0;
+      z-index:10000;
+      min-height:34px;
+      padding:8px 18px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:8px;
+      background:rgba(17,14,11,.97);
+      border-bottom:1px solid rgba(184,138,88,.42);
+      color:rgba(255,255,255,.75);
+      font-family:Inter,Arial,sans-serif;
+      font-size:10px;
+      font-weight:600;
+      letter-spacing:.11em;
+      text-align:center;
+      text-transform:uppercase;
+      backdrop-filter:blur(14px);
+      -webkit-backdrop-filter:blur(14px);
+    }
+    .ajaynxt-demo-notice a{
+      color:var(--accent,#b88a58);
+      font-weight:900;
+      text-decoration:none;
+      letter-spacing:.14em;
+    }
+    .ajaynxt-demo-notice a:hover{color:#fff}
+    .ajaynxt-demo-notice i{
+      width:3px;
+      height:3px;
+      flex:0 0 auto;
+      border-radius:50%;
+      background:var(--accent,#b88a58);
+    }
+    .ajaynxt-demo-notice strong{
+      color:rgba(255,255,255,.95);
+      font-size:9px;
+      font-weight:600;
+    }
+    body{padding-top:34px}
+    .site-header{top:34px!important}
+    .demo-identity-note{
+      margin-top:18px;
+      padding:13px 15px;
+      border-left:3px solid var(--accent,#b88a58);
+      border-radius:0 12px 12px 0;
+      background:rgba(184,138,88,.09);
+      color:inherit;
+      font-size:12px;
+      line-height:1.6;
+    }
+    .official-ajaynxt-links{
+      display:flex;
+      flex-wrap:wrap;
+      gap:9px;
+      margin-top:20px;
+    }
+    .official-ajaynxt-links a{
+      display:inline-flex;
+      align-items:center;
+      min-height:40px;
+      padding:9px 13px;
+      border:1px solid rgba(255,255,255,.16);
+      border-radius:999px;
+      color:inherit;
+      text-decoration:none;
+      font-size:11px;
+      font-weight:800;
+    }
+    .official-ajaynxt-links a:hover{
+      border-color:var(--accent,#b88a58);
+      color:var(--accent,#b88a58);
+    }
+    @media(max-width:700px){
+      .ajaynxt-demo-notice{
+        min-height:42px;
+        padding:7px 10px;
+        gap:5px;
+        flex-wrap:wrap;
+        line-height:1.35;
+        font-size:8px;
+        letter-spacing:.08em;
+      }
+      .ajaynxt-demo-notice strong{
+        width:100%;
+        font-size:7px;
+      }
+      .ajaynxt-demo-notice i{display:none}
+      body{padding-top:42px}
+      .site-header{top:42px!important}
+    }
+  </style>
+
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
+
+<div class="ajaynxt-demo-notice" role="note" aria-label="Demo website notice">
+  <span>This is a demo website concept by</span>
+  <a href="https://ajaynxt.com/" target="_blank" rel="noopener">AJAYNXT</a>
+  <i aria-hidden="true"></i>
+  <strong>Not a real interior design studio, architect, turnkey contractor or consultation service</strong>
+</div>
+
 
 <header class="site-header">
   <div class="shell nav">
@@ -60,7 +209,7 @@
       <a href="#consultation">Consultation</a>
       <a href="#contact">Contact</a>
     </nav>
-    <a class="nav-cta" href="#consultation">Start a Project</a>
+    <a class="nav-cta" href="#consultation">Open Demo Consultation</a>
   </div>
 </header>
 
@@ -252,7 +401,7 @@
         <label>Timeline<select name="timeline"><option>Within 3 Months</option><option>3–6 Months</option><option>6–12 Months</option><option>Planning Stage</option></select></label>
         <label>Service<select name="service"><option>Interior Design</option><option>Architecture</option><option>Renovation</option><option>Styling & Furniture</option><option>Turnkey Discussion</option></select></label>
         <label class="full">Project Notes<textarea name="notes" rows="5" placeholder="Current condition, rooms, priorities or reference style"></textarea></label>
-        <button class="button primary full" type="submit">Start on WhatsApp</button>
+        <button class="button primary full" type="submit">Send Demo Project Enquiry</button>
       </form>
     </div>
   </section>
@@ -276,6 +425,16 @@
         <h2>Turn design attention into qualified project enquiries</h2>
         <p>This showcase combines photo-first presentation with practical scope, budget and consultation flows.</p>
         <div class="contact-points"><span>Interior designer portfolios</span><span>Architecture studio websites</span><span>Project landing pages</span></div>
+        <div class="demo-identity-note">
+          <strong>Demo notice:</strong> Atelier Nira is a fictional portfolio concept. It is not a real interior design studio, architecture firm, turnkey contractor, furniture studio or live consultation service.
+        </div>
+        <div class="official-ajaynxt-links" aria-label="Official AJAYNXT contact details">
+          <a href="tel:+919929562585">Call · +91 99295 62585</a>
+          <a href="https://wa.me/919929562585" target="_blank" rel="noopener">WhatsApp</a>
+          <a href="mailto:ajayx3neha@gmail.com">Email</a>
+          <a href="https://www.instagram.com/ajay_nxt_/" target="_blank" rel="me noopener">Instagram · @ajay_nxt_</a>
+        </div>
+
       </div>
       <form class="contact-form reveal" id="contactForm">
         <label>Name<input name="name" required></label>
@@ -293,9 +452,14 @@
   <div class="shell footer-grid">
     <div><a class="brand" href="#home"><span class="brand-mark">N</span><span><strong>ATELIER NIRA</strong><small>INTERIORS · ARCHITECTURE</small></span></a><p>Photo-first interior website concept by AJAYNXT.</p></div>
     <div><strong>Explore</strong><a href="#projects">Projects</a><a href="#process">Process</a><a href="#consultation">Start a Project</a></div>
-    <div><strong>AJAYNXT</strong><a href="https://ajaynxt.com">ajaynxt.com</a><a href="tel:+919929562585">+91 99295 62585</a></div>
+    <div><strong>AJAYNXT</strong>
+      <a href="https://ajaynxt.com">ajaynxt.com</a>
+      <a href="tel:+919929562585">+91 99295 62585</a>
+      <a href="mailto:ajayx3neha@gmail.com">ajayx3neha@gmail.com</a>
+      <a href="https://www.instagram.com/ajay_nxt_/" target="_blank" rel="me noopener">@ajay_nxt_</a>
+    </div>
   </div>
-  <div class="shell footer-bottom">Concept content only. Replace projects, budgets, images, scope and credentials with verified client information.</div>
+  <div class="shell footer-bottom">Fictional concept website only. Not a real interior design studio or consultation service. Replace projects, budgets, images, scope and credentials with verified client information before commercial use.</div>
 </footer>
 
 <div class="mobile-actions"><a href="tel:+919929562585">Call</a><a href="https://wa.me/919929562585">WhatsApp</a><a href="#projects">Projects</a><a href="#consultation">Start</a></div>
